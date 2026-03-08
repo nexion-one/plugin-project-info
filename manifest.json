@@ -1,0 +1,24 @@
+{
+  "identifier": "com.nexion.official.project-info",
+  "name": "Project Info",
+  "version": "1.0.0",
+  "description": "On project open, auto-detect the tech stack and show a welcome summary notification.",
+  "author": "Nexion",
+  "main": "main.js",
+  "icon": "icon.png",
+  "activationEvents": [
+    "onStartup"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "project.detect",
+        "title": "Project: Detect Stack"
+      }
+    ]
+  },
+  "permissions": [
+    "process.spawn",
+    "filesystem.read"
+  ]
+}
